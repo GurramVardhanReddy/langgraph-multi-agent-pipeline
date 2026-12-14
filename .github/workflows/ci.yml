@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - name: Lint
+        run: ruff check src scripts tests
+      - name: Tests (orchestration, retries, fallback, judge, replanning, LLM guards; no API calls)
+        run: pytest -q
+      - name: Data is reproducible
+        run: |
+          python scripts/make_data.py
+          git diff --exit-code data/orders.csv
+      - name: Every failure scenario runs
+        run: PYTHONIOENCODING=utf-8 python scripts/demo_scenarios.py
+      - name: Small fault-injection study
+        run: python scripts/fault_study.py --seeds 5 --rates 0,0.3

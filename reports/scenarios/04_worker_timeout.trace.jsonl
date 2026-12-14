@@ -1,0 +1,18 @@
+{"node": "planner", "event": "start", "question": "Which regions and categories drive revenue, and where are returns high?"}
+{"node": "planner", "event": "plan", "planner": "rules", "subtasks": ["revenue_by_region", "monthly_revenue", "top_categories", "return_rate_by_channel", "discount_return_rate"]}
+{"node": "worker", "event": "done", "subtask": "t1", "analysis": "revenue_by_region", "agent": "duckdb", "tries": 1, "round": 0}
+{"node": "worker", "event": "done", "subtask": "t2", "analysis": "monthly_revenue", "agent": "duckdb", "tries": 1, "round": 0}
+{"node": "worker", "event": "done", "subtask": "t3", "analysis": "top_categories", "agent": "duckdb", "tries": 1, "round": 0}
+{"node": "worker", "event": "attempt_failed", "subtask": "t4", "agent": "duckdb", "attempt": 1, "kind": "timeout", "error": "no answer within 2.00s"}
+{"node": "worker", "event": "attempt_failed", "subtask": "t4", "agent": "duckdb", "attempt": 2, "kind": "timeout", "error": "no answer within 2.00s"}
+{"node": "worker", "event": "attempt_failed", "subtask": "t4", "agent": "duckdb", "attempt": 3, "kind": "timeout", "error": "no answer within 2.00s"}
+{"node": "worker", "event": "agent_gave_up", "subtask": "t4", "agent": "duckdb", "tries": 3}
+{"node": "worker", "event": "fallback", "subtask": "t4", "from_agent": "duckdb", "to_agent": "pandas"}
+{"node": "worker", "event": "done", "subtask": "t4", "analysis": "return_rate_by_channel", "agent": "pandas", "tries": 1, "round": 0}
+{"node": "worker", "event": "done", "subtask": "t5", "analysis": "discount_return_rate", "agent": "duckdb", "tries": 1, "round": 0}
+{"node": "judge", "event": "accepted", "subtask": "t1", "analysis": "revenue_by_region", "agent": "duckdb", "reasons": []}
+{"node": "judge", "event": "accepted", "subtask": "t2", "analysis": "monthly_revenue", "agent": "duckdb", "reasons": []}
+{"node": "judge", "event": "accepted", "subtask": "t3", "analysis": "top_categories", "agent": "duckdb", "reasons": []}
+{"node": "judge", "event": "accepted", "subtask": "t4", "analysis": "return_rate_by_channel", "agent": "pandas", "reasons": []}
+{"node": "judge", "event": "accepted", "subtask": "t5", "analysis": "discount_return_rate", "agent": "duckdb", "reasons": []}
+{"node": "synthesize", "event": "done", "status": "complete", "accepted": 5, "total": 5}

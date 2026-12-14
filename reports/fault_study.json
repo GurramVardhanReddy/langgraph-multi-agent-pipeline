@@ -1,0 +1,156 @@
+{
+ "seeds": 40,
+ "subtasks_per_run": 6,
+ "table": [
+  {
+   "rate": 0.0,
+   "mode": "naive",
+   "correct": 100.0,
+   "wrong": 0.0,
+   "missing": 0.0,
+   "complete_runs_%": 100.0,
+   "median_s": 0.07,
+   "mean_rounds": 1.0
+  },
+  {
+   "rate": 0.0,
+   "mode": "resilient",
+   "correct": 100.0,
+   "wrong": 0.0,
+   "missing": 0.0,
+   "complete_runs_%": 100.0,
+   "median_s": 0.13,
+   "mean_rounds": 1.0
+  },
+  {
+   "rate": 0.0,
+   "mode": "retry_no_judge",
+   "correct": 100.0,
+   "wrong": 0.0,
+   "missing": 0.0,
+   "complete_runs_%": 100.0,
+   "median_s": 0.08,
+   "mean_rounds": 1.0
+  },
+  {
+   "rate": 0.1,
+   "mode": "naive",
+   "correct": 90.0,
+   "wrong": 1.2,
+   "missing": 8.8,
+   "complete_runs_%": 62.5,
+   "median_s": 0.08,
+   "mean_rounds": 1.0
+  },
+  {
+   "rate": 0.1,
+   "mode": "resilient",
+   "correct": 100.0,
+   "wrong": 0.0,
+   "missing": 0.0,
+   "complete_runs_%": 100.0,
+   "median_s": 0.15,
+   "mean_rounds": 1.08
+  },
+  {
+   "rate": 0.1,
+   "mode": "retry_no_judge",
+   "correct": 98.8,
+   "wrong": 1.2,
+   "missing": 0.0,
+   "complete_runs_%": 100.0,
+   "median_s": 0.09,
+   "mean_rounds": 1.0
+  },
+  {
+   "rate": 0.2,
+   "mode": "naive",
+   "correct": 81.2,
+   "wrong": 2.1,
+   "missing": 16.7,
+   "complete_runs_%": 37.5,
+   "median_s": 0.09,
+   "mean_rounds": 1.0
+  },
+  {
+   "rate": 0.2,
+   "mode": "resilient",
+   "correct": 100.0,
+   "wrong": 0.0,
+   "missing": 0.0,
+   "complete_runs_%": 100.0,
+   "median_s": 0.15,
+   "mean_rounds": 1.15
+  },
+  {
+   "rate": 0.2,
+   "mode": "retry_no_judge",
+   "correct": 97.5,
+   "wrong": 2.5,
+   "missing": 0.0,
+   "complete_runs_%": 100.0,
+   "median_s": 0.1,
+   "mean_rounds": 1.0
+  },
+  {
+   "rate": 0.3,
+   "mode": "naive",
+   "correct": 69.6,
+   "wrong": 5.0,
+   "missing": 25.4,
+   "complete_runs_%": 22.5,
+   "median_s": 0.11,
+   "mean_rounds": 1.0
+  },
+  {
+   "rate": 0.3,
+   "mode": "resilient",
+   "correct": 100.0,
+   "wrong": 0.0,
+   "missing": 0.0,
+   "complete_runs_%": 100.0,
+   "median_s": 0.23,
+   "mean_rounds": 1.38
+  },
+  {
+   "rate": 0.3,
+   "mode": "retry_no_judge",
+   "correct": 92.9,
+   "wrong": 7.1,
+   "missing": 0.0,
+   "complete_runs_%": 100.0,
+   "median_s": 0.16,
+   "mean_rounds": 1.0
+  },
+  {
+   "rate": 0.5,
+   "mode": "naive",
+   "correct": 50.4,
+   "wrong": 10.0,
+   "missing": 39.6,
+   "complete_runs_%": 10.0,
+   "median_s": 0.42,
+   "mean_rounds": 1.0
+  },
+  {
+   "rate": 0.5,
+   "mode": "resilient",
+   "correct": 99.2,
+   "wrong": 0.0,
+   "missing": 0.8,
+   "complete_runs_%": 95.0,
+   "median_s": 0.62,
+   "mean_rounds": 1.92
+  },
+  {
+   "rate": 0.5,
+   "mode": "retry_no_judge",
+   "correct": 82.1,
+   "wrong": 17.9,
+   "missing": 0.0,
+   "complete_runs_%": 100.0,
+   "median_s": 0.5,
+   "mean_rounds": 1.0
+  }
+ ]
+}
